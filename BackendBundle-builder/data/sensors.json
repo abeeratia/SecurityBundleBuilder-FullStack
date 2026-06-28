@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sense-motion",
+    "name": "Wyze Sense Motion Sensor",
+    "description": "",
+    "image": "WyzeSenseMotionSensor.svg",
+    "price": 59.98,
+    "originalPrice": 59.98,
+    "discountBadge": null,
+    "variants": []
+  },
+  {
+    "id": "sense-hub",
+    "name": "Wyze Sense Hub (Required)",
+    "description": "",
+    "image": "WyzeSenseHub.svg",
+    "price": 0,
+    "originalPrice": 29.92,
+    "discountBadge": null,
+    "variants": []
+  }
+]

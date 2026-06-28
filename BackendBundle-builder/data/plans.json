@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cam-unlimited",
+    "name": "Cam Unlimited",
+    "description": "Home Monitoring Plan",
+    "image": "CamUnlimited.svg",
+    "price": 9.99,
+    "originalPrice": 12.99,
+    "discountBadge": null,
+    "variants": [],
+    "unit": "/mo"
+  }
+]
